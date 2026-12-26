@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Excel 合并工具
+Name[en]=Excel Merge
+GenericName=表格合并工具
+Comment=按主键把多份表格的内容合并进原始表格
+Exec=/usr/bin/excel-merge %F
+Icon=excel-merge
+Terminal=false
+Categories=Office;Utility;
+Keywords=excel;merge;xlsx;合并;表格;
+StartupNotify=true

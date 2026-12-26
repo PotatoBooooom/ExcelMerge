@@ -1,0 +1,13 @@
+Excel 合并工具 2.7.2  /  Windows 7 便携版
+
+Python 3.8.10 x86 及 VCRUNTIME140.dll 随 Windows 便携版提供。Python 许可见 LICENSE.txt。
+https://www.python.org/downloads/release/python-3810/
+
+通用 C 运行库来自 Microsoft.Windows.SDK.CPP 10.0.19041.5。
+Redist\10.0.19041.0\ucrt\DLLs\x86 下的 43 个 DLL 与 python.exe、pythonw.exe 放在同一目录。
+https://www.nuget.org/packages/Microsoft.Windows.SDK.CPP/10.0.19041.5
+https://aka.ms/WinSDKLicenseURL
+https://learn.microsoft.com/cpp/windows/universal-crt-deployment
+
+Tcl/Tk 8.6.12 x86 使用 CPython 项目的 Windows 组件。许可见 tcl\tcllicense.terms 和 tcl\tklicense.terms。
+https://github.com/python/cpython-bin-deps/tree/tcltk-8.6.12.0/win32

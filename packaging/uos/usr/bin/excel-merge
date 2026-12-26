@@ -1,0 +1,7 @@
+#!/bin/sh
+export PYTHONUTF8=1 PYTHONIOENCODING=utf-8 OPENPYXL_LXML=False
+dir=/opt/apps/excel-merge/files
+case "$1" in
+ --studio) shift; exec /usr/bin/python3 -B -s "$dir/studio.py" "$@" ;;
+ *) exec /usr/bin/python3 -B -s "$dir/merge_tool.py" "$@" ;;
+esac
