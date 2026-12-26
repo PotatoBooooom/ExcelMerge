@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+*.desktop text eol=lf
+packaging/uos/usr/bin/excel-merge text eol=lf
+*.xlsx binary
+*.png binary
